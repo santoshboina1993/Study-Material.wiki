@@ -5,4 +5,10 @@ PDF books:
 Online Resume:
 * creddle: https://content.creddle.io/persons/sign_in
 
+paperswithcode
+madewithml
+analytics vidhya
+listendata
+
+
  
