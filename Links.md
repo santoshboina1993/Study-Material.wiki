@@ -9,3 +9,9 @@
 
 ## Resume Builder:
 1. [Creddle](https://content.creddle.io/persons/sign_in)
+
+## NLP Repository:
+1. [Super Duper NLP Repo](https://notebooks.quantumstat.com/)
+
+
+
