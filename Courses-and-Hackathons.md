@@ -1,4 +1,4 @@
 ## Online Courses
 1. NPTL Swayam courses: https://swayam.gov.in/
-## Hackathons websites
-1. techgig: https://www.techgig.com/codegladiators
+2. UCBerkley: http://people.ischool.berkeley.edu/~dbamman/info256.html
+
